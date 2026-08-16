@@ -4,7 +4,7 @@ from fastmcp import FastMCP
 # FastMCP Cloud uses Streamable HTTP (default), so just use the /mcp URL
 mcp = FastMCP.as_proxy(
     "https://demo-nikhil-mcp-server-1.fastmcp.app/mcp",  # Standard FastMCP Cloud URL
-    name="Nitish Server Proxy"
+    name="Nikhil Server Proxy"
 )
 
 if __name__ == "__main__":
